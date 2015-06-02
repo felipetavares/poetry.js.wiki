@@ -24,7 +24,7 @@ are called **commands**.
 
 > A command is a code that changes the paiting color
 
-The source is parsed until a `|` is found at a **line beginning**, then this line
+The source is parsed until a **`|`** is found at a **line beginning**, then this line
 is interpreted as a command and the parsing resumes:
 
 ```
@@ -121,3 +121,27 @@ function () {
 
 Sometimes, one wants to put different colors to words that look the same. For example:
 
+```
+i = invariable();
+```
+
+if we want to colorize just the first i, we could try:
+
+```
+| {
+	blue i
+}
+i = invariable();
+```
+
+but this would colorize all three `i`s in the line!
+
+to solve this, we do:
+
+```
+| {
+	blue i'0
+}
+
+i = invariable();
+```
