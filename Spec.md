@@ -93,32 +93,31 @@ and can span over multiple lines. Using the previous example:
 
 ```
 | red {
-    green ( )
-	    blue { }
-		}
+green ( )
+blue { }
+}
 
-		function () {
-		}
-		```
+function () {
+}
+```
 
-		### Matching long words
+### Matching long words
 
-		In the former example, if one wants to put color in `function` but finds it too
-		annoying to re-type the entire word, this could be done:
+In the former example, if one wants to put color in `function` but finds it too
+annoying to re-type the entire word, this could be done:
 
-		```
-		| {
-		  blue func*
-		  }
+```
+| {
+	blue func*
+}
 
-		  function () {
+function () {
+}
+```
 
-		  }
-		  ```
+`*` matches all alphanumeric characters.
 
-		  `*` matches all alphanumeric characters.
+### Indexing words
 
-		  ### Indexing words
-
-		  Sometimes, one wants to put different colors to words that look the same. For example:
+Sometimes, one wants to put different colors to words that look the same. For example:
 
