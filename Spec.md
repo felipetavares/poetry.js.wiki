@@ -93,8 +93,8 @@ and can span over multiple lines. Using the previous example:
 
 ```
 | red {
-green ( )
-blue { }
+	green ( )
+	blue { }
 }
 
 function () {
